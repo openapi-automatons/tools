@@ -33,7 +33,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "js-yaml": "^5.5.0"
+    "js-yaml": "^5.5.1"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
